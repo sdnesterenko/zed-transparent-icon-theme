@@ -1,0 +1,8 @@
+id = "transparent-icons"
+name = "Transparent Zed Icons"
+version = "0.1.0"
+schema_version = 1
+description = "Zed's default file icons in softened brand colors, faded with transparency to keep them low-distraction."
+authors = ["Serhii Nesterenko"]
+repository = "https://github.com/sdnesterenko/zed-transparent-icon-theme"
+icon_themes = ["icon_themes/transparent-icons.json"]
